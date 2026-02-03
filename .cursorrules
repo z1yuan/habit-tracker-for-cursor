@@ -1,0 +1,100 @@
+# Cursor 项目工作流规则
+
+这是一个开发工作流模板项目，为 Cursor AI 助手提供结构化的开发流程。
+
+## 核心工作流：PIV Loop（Prime → Implement → Validate）
+
+本项目采用 PIV Loop 工作流，帮助 AI 助手系统化地完成开发任务：
+
+1. **Prime（准备）** - 加载项目上下文和代码库理解
+2. **Implement（实现）** - 基于计划逐步实现功能
+3. **Validate（验证）** - 运行测试、检查代码质量
+
+![PIV Loop Diagram](PIVLoopDiagram.png)
+
+## 项目结构
+
+```
+project/
+├── .cursor/
+│   ├── rules/          # 工作流规则文件
+│   │   ├── prime.md
+│   │   ├── plan-feature.md
+│   │   ├── execute.md
+│   │   ├── validate.md
+│   │   └── ...
+│   └── reference/      # 技术最佳实践文档
+│       ├── fastapi-best-practices.md
+│       ├── react-frontend-best-practices.md
+│       └── ...
+├── .cursor-plans/      # 功能实现计划存储
+├── .cursor-reviews/    # 代码审查报告存储
+└── CURSOR.md          # 项目特定指令
+```
+
+## 使用指南
+
+### 开始新功能开发
+
+1. **加载项目上下文**
+   - 阅读 `.cursor/rules/prime.md` 了解如何加载项目上下文
+   - 或者直接说："请帮我加载项目上下文"
+
+2. **规划功能**
+   - 阅读 `.cursor/rules/plan-feature.md` 了解规划流程
+   - 或者说："请帮我规划 [功能描述] 的实现"
+
+3. **执行实现**
+   - 阅读 `.cursor/rules/execute.md` 了解执行流程
+   - 或者说："请按照计划 [计划文件路径] 执行实现"
+
+4. **验证和审查**
+   - 阅读 `.cursor/rules/validate.md` 了解验证流程
+   - 或者说："请帮我验证当前的实现"
+
+### 其他常用操作
+
+- **创建 PRD** - 阅读 `.cursor/rules/create-prd.md`
+- **代码审查** - 阅读 `.cursor/rules/code-review.md`
+- **提交代码** - 阅读 `.cursor/rules/commit.md`
+- **Bug 修复** - 阅读 `.cursor/rules/bug-fix-rca.md`
+
+## 规则文件说明
+
+所有规则文件都在 `.cursor/rules/` 目录下。当你需要执行某个工作流时：
+
+1. 告诉 AI："请阅读并遵循 .cursor/rules/[规则名称].md"
+2. 或者直接用自然语言描述你的需求，AI 会自动找到合适的规则
+
+## 最佳实践参考
+
+在 `.cursor/reference/` 目录下有各种技术栈的最佳实践文档：
+
+- FastAPI 开发规范
+- React 前端开发规范
+- SQLite 数据库规范
+- 测试和日志规范
+- 部署最佳实践
+
+当开发特定技术栈的功能时，AI 会自动参考这些文档。
+
+## 自定义项目
+
+填写 `CURSOR.md` 文件，包含：
+
+- 项目技术栈
+- 项目结构
+- 运行命令
+- 代码规范
+- 日志策略
+- 数据库信息
+- 测试策略
+
+这些信息会帮助 AI 更好地理解和开发你的项目。
+
+## 提示
+
+- 使用自然语言与 AI 交流即可，无需记忆具体命令
+- AI 会根据上下文自动选择合适的工作流
+- 所有规则文件都是指导性的，AI 会灵活应用
+- 随时可以要求 AI 解释当前在做什么或为什么这样做

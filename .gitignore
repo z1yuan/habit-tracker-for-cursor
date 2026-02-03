@@ -6,3 +6,9 @@ node_modules
 .ruff_cache
 .vscode
 __pycache__
+
+# Cursor 工作目录（这些目录中的文件通常是工作产物）
+# 如果你想追踪这些文件，可以注释掉相应的行
+# .cursor-plans/
+# .cursor-reviews/
+# .cursor-rca/
